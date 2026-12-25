@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "msentropy"
+version = "2.0.0"
+description = "Multiscale entropy and sample entropy of physiological time series"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Albert C. Yang" },
+]
+keywords = ["multiscale entropy", "sample entropy", "complexity", "EEG", "fMRI", "heart rate variability"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = ["numpy>=1.21"]
+
+[project.optional-dependencies]
+fast = ["numba>=0.56"]
+nifti = ["nibabel>=3.2"]
+
+[project.urls]
+Homepage = "https://precisionpsychiatry.org/tools/"
+Repository = "https://github.com/accyang/msentropy"
+
+[tool.setuptools.packages.find]
+where = ["python/src"]

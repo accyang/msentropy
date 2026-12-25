@@ -1,0 +1,73 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it together with the papers that
+  introduced the method (listed under references and in README.md).
+title: "msentropy: multiscale entropy toolbox for MATLAB and Python"
+abstract: >-
+  Multiscale entropy and sample entropy of physiological time series (EEG,
+  fMRI, heart rate), with MATLAB and Python implementations that give the
+  same results.
+type: software
+version: 2.0.0
+date-released: "2026-12-25"
+license: BSD-3-Clause
+url: "https://precisionpsychiatry.org/tools/"
+repository-code: "https://github.com/accyang/msentropy"
+authors:
+  - family-names: Yang
+    given-names: Albert C.
+    affiliation: >-
+      Laboratory of Precision Psychiatry, National Yang Ming Chiao Tung
+      University and Taipei Veterans General Hospital
+keywords:
+  - multiscale entropy
+  - sample entropy
+  - complexity
+  - EEG
+  - fMRI
+  - heart rate variability
+references:
+  - type: article
+    title: "Multiscale entropy analysis of complex physiologic time series"
+    authors:
+      - family-names: Costa
+        given-names: M.
+      - family-names: Goldberger
+        given-names: A. L.
+      - family-names: Peng
+        given-names: C.-K.
+    journal: "Physical Review Letters"
+    year: 2002
+    volume: 89
+    issue: 6
+    start: "068102"
+    doi: 10.1103/PhysRevLett.89.068102
+  - type: article
+    title: "Multiscale entropy analysis of biological signals"
+    authors:
+      - family-names: Costa
+        given-names: M.
+      - family-names: Goldberger
+        given-names: A. L.
+      - family-names: Peng
+        given-names: C.-K.
+    journal: "Physical Review E"
+    year: 2005
+    volume: 71
+    issue: 2
+    start: "021906"
+    doi: 10.1103/PhysRevE.71.021906
+  - type: article
+    title: "Physiological time-series analysis using approximate entropy and sample entropy"
+    authors:
+      - family-names: Richman
+        given-names: J. S.
+      - family-names: Moorman
+        given-names: J. R.
+    journal: "American Journal of Physiology-Heart and Circulatory Physiology"
+    year: 2000
+    volume: 278
+    issue: 6
+    start: H2039
+    end: H2049
+    doi: 10.1152/ajpheart.2000.278.6.H2039
