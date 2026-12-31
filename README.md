@@ -6,6 +6,7 @@
 | Released | 25 December 2026 |
 | From | Laboratory of Precision Psychiatry, National Yang Ming Chiao Tung University and Taipei Veterans General Hospital — <https://precisionpsychiatry.org/> |
 | Source | <https://github.com/accyang/msentropy> |
+| Web page | <https://precisionpsychiatry.org/tools/multiscale-entropy/> |
 | Licence | BSD 3-Clause ([LICENSE](LICENSE)) |
 | Cite as | See [How to cite](#how-to-cite) |
 
